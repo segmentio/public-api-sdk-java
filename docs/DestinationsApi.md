@@ -697,7 +697,7 @@ public class Example {
 
 Update Destination
 
-Updates an existing Destination.  **Note**: if you attempt to update read-only settings for your destination you&#39;ll encounter the following behavior:    * If only read-only properties are being updated, the endpoint will return an HTTP 400 error.   * If there&#39;s a mix of writable and read-only properties in the payload, the request will be accepted, the writable properties will be updated and the read-only properties ignored.     • When called, this endpoint may generate the &#x60;Integration Disabled&#x60; event in the [audit trail](/tag/Audit-Trail).  Config API omitted fields: - &#x60;updateMask&#x60;          
+Updates an existing Destination.  **Note**: if you attempt to update read-only settings for your destination you&#39;ll encounter the following behavior:    * If only read-only properties are being updated, the endpoint will return an HTTP 400 error.   * If there&#39;s a mix of writable and read-only properties in the payload, the request will be accepted, the writable properties will be updated and the read-only properties ignored.     • When called, this endpoint may generate the &#x60;Integration Disabled&#x60; event in the [audit trail](/tag/Audit-Trail).  Config API omitted fields: - &#x60;updateMask&#x60;             The rate limit for this endpoint is 60 requests per minute, which is lower than the default due to access pattern restrictions. Once reached, this endpoint will respond with the 429 HTTP status code with headers indicating the limit parameters. See [Rate Limiting](/#tag/Rate-Limits) for more information.
 
 ### Example
 

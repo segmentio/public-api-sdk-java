@@ -1950,7 +1950,11 @@ public class DestinationsApi {
      * there&#39;s a mix of writable and read-only properties in the payload, the request will be
      * accepted, the writable properties will be updated and the read-only properties ignored. •
      * When called, this endpoint may generate the &#x60;Integration Disabled&#x60; event in the
-     * [audit trail](/tag/Audit-Trail). Config API omitted fields: - &#x60;updateMask&#x60;
+     * [audit trail](/tag/Audit-Trail). Config API omitted fields: - &#x60;updateMask&#x60; The rate
+     * limit for this endpoint is 60 requests per minute, which is lower than the default due to
+     * access pattern restrictions. Once reached, this endpoint will respond with the 429 HTTP
+     * status code with headers indicating the limit parameters. See [Rate
+     * Limiting](/#tag/Rate-Limits) for more information.
      *
      * @param destinationId (required)
      * @param updateDestinationV1Input (required)
@@ -1981,7 +1985,11 @@ public class DestinationsApi {
      * there&#39;s a mix of writable and read-only properties in the payload, the request will be
      * accepted, the writable properties will be updated and the read-only properties ignored. •
      * When called, this endpoint may generate the &#x60;Integration Disabled&#x60; event in the
-     * [audit trail](/tag/Audit-Trail). Config API omitted fields: - &#x60;updateMask&#x60;
+     * [audit trail](/tag/Audit-Trail). Config API omitted fields: - &#x60;updateMask&#x60; The rate
+     * limit for this endpoint is 60 requests per minute, which is lower than the default due to
+     * access pattern restrictions. Once reached, this endpoint will respond with the 429 HTTP
+     * status code with headers indicating the limit parameters. See [Rate
+     * Limiting](/#tag/Rate-Limits) for more information.
      *
      * @param destinationId (required)
      * @param updateDestinationV1Input (required)
@@ -2014,7 +2022,10 @@ public class DestinationsApi {
      * request will be accepted, the writable properties will be updated and the read-only
      * properties ignored. • When called, this endpoint may generate the &#x60;Integration
      * Disabled&#x60; event in the [audit trail](/tag/Audit-Trail). Config API omitted fields: -
-     * &#x60;updateMask&#x60;
+     * &#x60;updateMask&#x60; The rate limit for this endpoint is 60 requests per minute, which is
+     * lower than the default due to access pattern restrictions. Once reached, this endpoint will
+     * respond with the 429 HTTP status code with headers indicating the limit parameters. See [Rate
+     * Limiting](/#tag/Rate-Limits) for more information.
      *
      * @param destinationId (required)
      * @param updateDestinationV1Input (required)
